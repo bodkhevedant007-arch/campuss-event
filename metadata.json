@@ -1,0 +1,6 @@
+{
+  "name": "Campus Hub",
+  "description": "A unified, searchable campus portal bringing college events, academic deadlines, and career opportunities into one place.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
